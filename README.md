@@ -37,6 +37,7 @@ captures of the Windows utility. It is not made or endorsed by Canon.
 | Printer | Status |
 |---|---|
 | Canon imageCLASS MF741Cdw / MF743Cdw (i-SENSYS MF741C/743C), firmware 15.01 | ✅ Tested: glass, feeder, color and B&W, sleep and wake-up |
+| Canon imageCLASS MF620C Series | ⚠️ Tested over Wi-Fi only: flatbed color from the panel and `--scan-now`; requires an `MF620C Series` entry in SANE's pixma backend (not in SANE 1.4.0; patched locally). Feeder, B&W and sleep/wake-up not tested |
 | Other Canon imageCLASS / i-SENSYS models with **Scan → Computer** | Probably. Please [open an issue](../../issues) to report yours |
 
 Requirements:
